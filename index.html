@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101827">
-  <meta name="description" content="Página inicial do Gerenciamento Bot.">
+  <meta name="description" content="Gestão de produtos, estoque, vendas e relatórios para pequenos negócios.">
   <title>Gerenciamento Bot</title>
   <style>
     :root {
@@ -58,18 +58,28 @@
     }
 
     footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
       margin-top: 3rem;
       color: #8291a7;
       font-size: .9rem;
     }
+
+    a { color: #8ce0c0; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   </style>
 </head>
 <body>
   <main>
-    <div class="label">Bem-vindo</div>
+    <div class="label">Gestão para pequenos negócios</div>
     <h1>Gerenciamento Bot</h1>
-    <p>Uma página inicial para o seu projeto. Personalize este espaço com informações, recursos e links úteis para quem visita.</p>
-    <footer>Publicado com GitHub Pages</footer>
+    <p>Cadastre produtos, acompanhe o estoque e as movimentações, registre vendas e consulte relatórios em um só lugar.</p>
+    <footer>
+      <span>Publicado com GitHub Pages</span>
+      <a href="privacy-policy.html">Política de Privacidade</a>
+      <a href="terms-of-service.html">Termos de Serviço</a>
+    </footer>
   </main>
 </body>
 </html>
